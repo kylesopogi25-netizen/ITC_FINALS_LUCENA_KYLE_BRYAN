@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impact | Second Chance</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-md sticky-top bg-black border-bottom" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Second Chance</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse justify-content-end" id="menu">
+        <div class="navbar-nav">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="shop.html">Shop</a>
+          <a class="nav-link active" href="impact.html" aria-current="page">Impact</a>
+          <a class="nav-link" href="tips.html">Tips</a>
+          <a class="nav-link" href="story.html">Story</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <div class="container pt-3"><a class="link-light small" href="index.html#impact">&larr; Back to homepage</a></div>
+<section id="impact">
+        <div class="container">
+          <h1 class="display-5 fw-semibold mb-4">Impact</h1>
+          <p class="text-secondary">Counted from the 24 pieces listed in my shop. These are listings, not completed sales.</p>
+          <div class="row g-3 text-center mb-4 impact-stats">
+            <div class="col-12 col-sm-4"><p class="display-4 fw-semibold mb-0 stat-number">24</p><p class="text-secondary">pieces up for a second owner</p></div>
+            <div class="col-12 col-sm-4"><p class="display-4 fw-semibold mb-0 stat-number">18,000 L</p><p class="text-secondary">water used to make 6 new cotton shirts, like my 6 tees*</p></div>
+            <div class="col-12 col-sm-4"><p class="display-4 fw-semibold mb-0 stat-number">₱455</p><p class="text-secondary">average price in my shop</p></div>
+          </div>
+          <p class="small text-secondary">*Estimate: about 3,000 L per cotton shirt (<a class="link-light" href="https://www.unccd.int/resources/unccd-library/water-clothing">UNCCD</a>), assuming cotton and that each tee replaces a new one.</p>
+
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <h3 class="h5 mb-3">Chart: items per category</h3>
+              <div class="mb-3">
+                <div class="d-flex justify-content-between small"><span>Bottoms</span><span>6 items</span></div>
+                <div class="progress"><div class="progress-bar bg-light" style="width: 25%"></div></div>
+              </div>
+              <div class="mb-3">
+                <div class="d-flex justify-content-between small"><span>Outerwear</span><span>6 items</span></div>
+                <div class="progress"><div class="progress-bar bg-light" style="width: 25%"></div></div>
+              </div>
+              <div class="mb-3">
+                <div class="d-flex justify-content-between small"><span>Dresses &amp; Tops</span><span>6 items</span></div>
+                <div class="progress"><div class="progress-bar bg-light" style="width: 25%"></div></div>
+              </div>
+              <div class="mb-3">
+                <div class="d-flex justify-content-between small"><span>Tees</span><span>6 items</span></div>
+                <div class="progress"><div class="progress-bar bg-light" style="width: 25%"></div></div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <h3 class="h5 mb-3">Try it: your tee swap</h3>
+              <label for="tees" class="form-label">How many second-hand tees will you buy instead of new ones?</label>
+              <input type="number" id="tees" class="form-control calc" min="0" max="100" step="1" value="1" aria-describedby="calc-help">
+              <p id="calc-help" class="small text-secondary mt-2 mb-0">Enter a whole number from 0 to 100.</p>
+              <p class="fs-5 mt-3" aria-live="polite">About <b id="water">3,000</b> litres of estimated water use for the equivalent number of new cotton shirts.</p>
+              <h3 class="h5 mb-3">Sustainability tips</h3>
+              <ul class="text-secondary">
+                <li>Buy less and choose pieces you will wear often.</li>
+                <li>Wash in cold water and air dry to make clothes last.</li>
+                <li>Repair before you throw away.</li>
+                <li>Sell, swap or donate clothes you no longer wear.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+  </main>
+  <footer class="border-top py-4 text-center text-secondary small">
+    &copy; 2026 Second Chance &middot; <a class="link-light" href="contact.html">Contact</a>
+  </footer>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+</html>

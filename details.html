@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Details | Second Chance</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-md sticky-top bg-black border-bottom" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Second Chance</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse justify-content-end" id="menu">
+        <div class="navbar-nav">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link active" href="shop.html">Shop</a>
+          <a class="nav-link" href="impact.html">Impact</a>
+          <a class="nav-link" href="tips.html">Tips</a>
+          <a class="nav-link" href="story.html">Story</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <div class="container pt-3"><a class="link-light small" href="shop.html">&larr; Back to shop</a></div>
+    <section>
+      <div class="container">
+        <p id="not-found" hidden>Item not found. <a class="link-light" href="shop.html">Browse the shop.</a></p>
+        <div class="row align-items-center g-4" id="product-detail" hidden>
+          <div class="col-md-6">
+            <img class="w-100 rounded-4 detail-photo" id="d-photo" alt="">
+          </div>
+          <div class="col-md-6">
+            <h1 class="display-5 fw-semibold" id="d-title"></h1>
+            <p class="h3" id="d-price"></p>
+            <p class="text-secondary" id="d-meta"></p>
+            <h2 class="h5 mt-4">Product description</h2>
+            <p id="d-info"></p>
+            <h2 class="h5 mt-4">Seller contact</h2>
+            <p>Second Chance &middot; <a class="link-light" href="contact.html">Contact the seller</a></p>
+            <a class="btn btn-light rounded-pill" id="inquire" href="contact.html">Email the seller</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="border-top py-4 text-center text-secondary small">
+    &copy; 2026 Second Chance &middot; <a class="link-light" href="contact.html">Contact</a>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+</html>
